@@ -1,0 +1,2 @@
+# All tools use Python 3.8+ standard library only
+# Optional extras noted per-tool

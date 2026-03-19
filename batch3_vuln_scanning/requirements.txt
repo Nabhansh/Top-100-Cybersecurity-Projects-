@@ -1,0 +1,3 @@
+# Core (no extra install needed — all stdlib)
+# Optional enhancements:
+boto3>=1.28.0   # for AWS cloud scanning (#90)
